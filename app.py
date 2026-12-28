@@ -28,7 +28,7 @@ st.set_page_config(
 def load_data():
 
     path = kagglehub.dataset_download(
-        "ashydv/advertising-dataset"
+        "bumba5341/advertisingcsv"
     )
 
     files = [
@@ -575,4 +575,3 @@ st.caption(
     "CodeAlpha | Sales Prediction Project | "
     "Developed by Sourabh Singh Rajput"
 )
-    
