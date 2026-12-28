@@ -27,7 +27,7 @@ and a Streamlit dashboard for live sales prediction.
 Dataset: Advertising Dataset
 
 Source:
-https://www.kaggle.com/datasets/ashydv/advertising-dataset
+https://www.kaggle.com/datasets/bumba5341/advertisingcsv
 
 ### Dataset Features
 
